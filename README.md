@@ -1,4 +1,6 @@
 # BMI Calculator
+
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/bmi-calculator/)
 BMI calculator built with HTML, CSS and JavaScript.
 
 ## Use
